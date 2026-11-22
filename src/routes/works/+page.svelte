@@ -1,0 +1,1 @@
+<script>import WorkList from '#lib/components/WorkList.svelte'; let { data } = $props();</script><svelte:head><title>Works & archive — Bill Hart</title><meta name="description" content="Explore Bill Hart's artworks, essays, installations and experiments with technology." /></svelte:head><WorkList works={data.works} />

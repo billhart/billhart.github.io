@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--XML Data Tree For Flash visualisation project - Bill Hart 2003-->
+<node desc="art technology and meaning">
+  <element description="Electronic Art, Art and Technology, Video Art, Sound Art, New Media, Speculative"
+           links="experimental,video,animation,net.art,installation,interactive"
+           name="E-Media" />
+
+  <element description="production processes - planning to realisation, using cameras, editing, post production"
+           links="documentary,video-art,narrative,installation" name="video" />
+
+  <element description="documentary video" links="video" name="documentary" />
+
+  <element description="A portion, piece, or segment that is representative of a whole"
+           links="video,animation" name="narrative" />
+
+  <element description="Of or relating to a device that can read, write, or store information that is represented in numerical form"
+           links="video" name="video-art" />
+
+  <element description="A step-by-step problem-solving procedure, especially an established, recursive computational procedure for solving a problem in a finite number of steps."
+           links="video" name="installation" />
+
+  <element description="Not just music, sound can be an art form in itself, it is one of the most evocative of the senses"
+           links="E-Media" name="sound" />
+
+  <element description="The art of making images move"
+           links="claymation,3D,hand-drawn" name="animation" />
+
+  <element description="animation of plasticine sculptures" name="claymation" />
+
+  <element description="Animations constructed using sophisticated computer software to construct virtual objects."
+           name="3D" />
+
+  <element description="The use of ultimate purpose or design as a means of explaining phenomena."
+           name="hand-drawn" />
+
+  <element description="Art created by writing software, also called generative art"
+           name="software" />
+
+  <element description="art that exists only on the internet" name="net.art" />
+
+  <element description="art that responds, reacts or engages a viewer"
+           name="interactive" />
+</node>

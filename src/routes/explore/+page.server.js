@@ -1,0 +1,1 @@
+import { graph } from '#lib/server/graph.js'; export const load = () => ({ graph });

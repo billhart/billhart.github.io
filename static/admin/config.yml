@@ -1,0 +1,30 @@
+backend:
+  name: github
+  repo: billhart/billhart.github.io
+  branch: master
+# To enable OAuth, deploy Sveltia CMS Authenticator and add backend.base_url.
+# Local folder access and GitHub token sign-in work without an OAuth service.
+site_url: https://billh.art
+media_folder: static/media/uploads
+public_folder: /media/uploads
+collections:
+  - name: works
+    label: Works & archive
+    folder: src/content/works
+    create: true
+    slug: '{{slug}}'
+    preview_path: '{{slug}}/'
+    fields:
+      - {name: title, label: Title, widget: string}
+      - {name: date, label: Date, widget: datetime, format: YYYY-MM-DD, time_format: false, required: false}
+      - {name: updated, label: Updated, widget: datetime, format: YYYY-MM-DD, time_format: false, required: false}
+      - {name: source, label: Source, widget: select, options: [drupal, publii, vimeo, merged, original], default: original}
+      - {name: legacy_nid, label: Legacy Drupal ID, widget: number, required: false}
+      - {name: vimeo_id, label: Vimeo ID, widget: string, required: false, pattern: ['^[0-9]*$', 'Use the numeric Vimeo ID']}
+      - {name: archive_video, label: Original archive video path, widget: hidden, required: false}
+      - {name: video_file, label: Web video URL or local media file, widget: file, required: false}
+      - {name: featured_image, label: Featured image, widget: image, required: false}
+      - {name: image_caption, label: Image caption, widget: string, required: false}
+      - {name: tags, label: Tags, widget: list, default: []}
+      - {name: summary, label: Summary, widget: text, required: false}
+      - {name: body, label: Body, widget: markdown}

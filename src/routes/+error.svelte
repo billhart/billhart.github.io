@@ -1,0 +1,1 @@
+<script>import { page } from '$app/state';</script><div class="archive-page"><h1>{page.status}</h1><p>{page.error?.message || 'This page could not be found.'}</p><a href="/works/">Explore the archive →</a></div>

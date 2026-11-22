@@ -1,0 +1,172 @@
+{
+  "entries": [
+    {
+      "id": "178699211",
+      "title": "Documentation - Conversations in the Dark",
+      "description": "Hybrid documentation (photographic and digital) of a generative software art installation - \"Conversations in the Dark\". This work was installed in the Rosny Barn as part of the Dark Mofo Festival June 2013 in Hobart, Tasmania.\n\u201cConversations in the Dark\u201d, invites you to undertake a journey inwards, beneath the exoskeleton of possessions, the carapace of social and professional identity, to the interior where we have many, diverse and often conflicted voices. A recent article in New Scientist talks about how our thinking processes developed through conversation and retain many of its qualities.\nWhen the eye and ear turn inwards to this interior space, we begin a journey towards dreams and oblivion. This work contemplates this space of thought and image, but it is a metaphorical rather than a factual journey, its not trying to illustrate or visualise some theory of mind, but is closer to being a collection of anecdotes and personal observations.\nA review of the artwork by Erin Sickler can be found in Artlink Vol33 no 3, artlink.com.au/articles/4019/conversations-in-the-dark-bill-hart/",
+      "upload_date": "20160813",
+      "thumbnail": "https://i.vimeocdn.com/video/586405627-058902f12853a9e13b01adb9ca9454a3fff75b3ba2fc63d29dba8a896ed0acc0-d_640?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "118453579",
+      "title": "Words",
+      "description": "This animation grew out of earlier large format prints I had been doing using the gimp and perl forming images from texts.  I grew interested in creating dynamic relationships between the objects and texts, kind of like a narrative in text and form.  I knew that it would be challenging to make the forms recognisable given that the largest screen animation size I could do would be 1024 x 768 pixels (at the time), when I had been working on static images of up to 30,000 pixels across.  I decided to do an initial experiment with a bunch of objects I photographed, like keys, symbols, pieces of text, parts of faces and bodies to see what would be recognisable.  I used a simple cubic spline interpolation method to interpolate peices of text between one image and the next.  Each frame was then rendered using the gimp as a 1024x768 pixel image.  It took a long time, approx 6 weeks of processing to render, I ended up by stopping it half way through.\n\nThere had to be another way I thought, this was going to take too long to refine....",
+      "upload_date": "20150202",
+      "thumbnail": "https://i.vimeocdn.com/video/505472843-a4cfbe22df5efc771c2c1ed8e3ddc9585d4fb8b0745f5b516965997236cc247e-d_640?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "118452224",
+      "title": "Trespass",
+      "description": "Analogue video I made in 1992 as a student\n\nAll video shot in and around Remarkable Cave, Tasman Peninsula, Tasmania. A bunch of local boys having fun throwing video cameras off cliffs and also considering their identity at a time of emerging awareness of indigenous culture. Tasman peninsula is a special place; site of extraordinary beauty, massacres, brutal penal colonies and honeymooners swept from the rocks by freak waves.",
+      "upload_date": "20150201",
+      "thumbnail": "https://i.vimeocdn.com/video/505470977-a877a81d68d349de25fbda5afe5f794457324d646d744c9419de698f2e774f13-d_295x166?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "118452223",
+      "title": "Am I Still Here",
+      "description": "First year art school angst",
+      "upload_date": "20150201",
+      "thumbnail": "https://i.vimeocdn.com/video/505470969-3e47b7ae8c798cda64b7c50bedd3cfdae44982a025b0dab1d48089f7c6d91191-d_295x166?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "118452222",
+      "title": "Wire And Water",
+      "description": "This is an analogue video I did as a student.\n\nYou don't have to have sophisticated digital technology to create visual effects. Simple keying and shooting through a fish tank filled with water creates the rippling text.\n\nOne of the most interesting trends in the past few years is the move to working with hybrid approaches to media.",
+      "upload_date": "20150201",
+      "thumbnail": "https://i.vimeocdn.com/video/505470967-ded3b424afdd4bba4cb4c71decaa2fa40f68ecd4b5b58f9192c4c87c401be356-d_295x166?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "118451973",
+      "title": "Moebius",
+      "description": "As an avoidance strategy for having to produce my PhD proposal I came up with the idea of three interlinked moebius strips representing the central ideas of the project.",
+      "upload_date": "20150201",
+      "thumbnail": "https://i.vimeocdn.com/video/505470663-212360c95142fa301ab4fe60164842d0b79ba04844f5733e2e8c884a7abdeb36-d_640?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "118451570",
+      "title": "Ontological Drift",
+      "description": "Ontology is the branch of metaphysics that explores the nature of being; in information science it is the representation of a set of concepts and their relationships with a specific area of interest or field of study.  Drifting is to move involuntarily into a certain situation or condition.  The words in Ontological Drift come from two Wikipedia lists of words , a list of words ending in -ism (3487) and words ending in -ology (804). \n\nWords ending in \u2018isms\u2019 relate to several categories of usage, often slightly derogatory, often they relate to an ideology, a denoting a subjective belief or doctrine, but can also refer to pathological conditions.  Words ending in \u2018ology\u2019 denote a branch of knowledge, there are many more isms than ologies in use in the English language.  So the text of the work contains an inventory of labels for subjective practise and objective study.\n\nThe words are rendered on flexible arcs (defined by three anchor points) in a three dimensional space with an orthographic viewpoint.  The animation system uses a simulation of a spring dynamics attached to each anchor point, the spring strengths are quantised into five strengths to give some cohesion to the movement, and over time the spring strength and damping coefficient increase to decrease the oscillations and converge on their anchor points.\n\nThe anchor points are derived from source imagery using drawing algorithm #6.  The source images are from a personal collection of incidental photographs.  They are images of objects, family members, travel photos, the local neighbourhood.  In general the images have been chosen to have a distinct form or structure, some have been modified to remove the background so that the object of the image will render clearly.  The images are intended to convey a subjective sense of interior imagery - a glimpse of a memory or imagining that may be occurring as you talk to another, rather than objective documentation of experience.\n\nThe gestation of this work has been long and complex  the intention is to  probe the connection between the contextual soup of knowledge and belief, the resonance's of association through which we swim and the direct sensory experience we have of the world.",
+      "upload_date": "20150201",
+      "thumbnail": "https://i.vimeocdn.com/video/505471820-f9d72b3b89a5c90c661fa3f9f13f7828b93d3cb06d703cbf6344097524127df3-d_640?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "118451457",
+      "title": "The Transient Taxonomies of Art",
+      "description": "The content for this work is based on a web site developed by Robert Belton, called Words of Art I had been experimenting with force directed graphs, when I saw this web site and thought of it as an ontology, a rhizome of cross referenced terms. I had been pondering the idea of simulating an ecosystem of ideas, a visualisation of a \u2018meme tank\u2019. I had also been looking at the work of Nodebox Research, and the system they had developed using search engines as a reservoir of consensus knowledge about the world to assign colour and tone to a word.\n\nThe Transient Taxonomies of Art uses the terms from Belton\u2019s glossary of art terms, and assigns a colour and importance to them based on the yahoo search engine. The dynamics and interaction of the terms are based on a modified predator - prey flocking algorithm developed by Craig Reynolds. The work is displayed across a row of three monitors that give a perspectival view into the space of the simulation, in a similar manner to the viewing windows of a large commercial aquarium.\n\nThere is a level of irony to this work; I have come to the conclusion that the emergent behaviour of a flocking algorithm (a simple set of rules which generates group dynamics similar to flock birds or herds of animals), is similar to other mathematical complexity generators, essentially a formalism. In the title for the work transient is a synonym for emergent and taxonomy a referent to the hierarchal organisation of the original website and the classification of living forms. All artists who work with generative systems would like to create work that is truly open ended, that can with time increase its complexity, but while emergent algorithms such as flocking are useful and intriguing ways of generating group behaviour, but they are not of themselves, creative, no novel forms will emerge from it, the meaning in the work lies in the semantic associations we bring to it, the chance association of castration with lacanianism.",
+      "upload_date": "20150201",
+      "thumbnail": "https://i.vimeocdn.com/video/505470009-dec5ca9568df8fb26957b2868f5f361c016d0565a8539d370ceddcb5e751c068-d_640?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "118450730",
+      "title": "Stories About You",
+      "description": "We maintain a fiction about our internal cohesiveness, but close observation of inner process reveal not a single I, but a plethora of voices, a weave of narrative constructing and retelling the stories that make up who we are.  We change with each moment, we can be many people with different belief, capable of things we would never publicly admit.  We as conscious beings are the sum of the stories that we tell ourselves.\n\nAs social beings we have an appetite for the deeds of others, by which we can measure ourselves, there is a prurient satisfaction in reading a truly transgressive confession.\n\nThe text in this work comes from a web site called onesentence , which invites people to submit true stories that can be expressed in one sentence.  I extracted the stories from the web site and edited them to remove gender and geographic clues, and the more repetitious themes.  The work presents a three dimensional space with a neutral surface facing the viewer, the dynamics engine takes these stories and inscribes them on ribbons of text which are released and fall to the floor, where they gradually outline the image of a face, in time when the face is completed, the ribbons of text are swept away and it begins again.\n\nThe image of the face comes from that of a visitor to the gallery whose face has been detected and captured, my intention for the work, is that the viewer may be engaged in a public act of participating in the consumption and judgement of others, to be confronted by the shock of seeing an image being formed of themselves.  A switch from spectator to subject to provoke a greater awareness of self, and the multiplicity of others.  We all have something to hide, we are all surprisingly alike.",
+      "upload_date": "20150201",
+      "thumbnail": "https://i.vimeocdn.com/video/505469104-8a8783d5d24898b0c15fedce0f53ef3cb4488bac1c0789c245270d2167786817-d_640?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "118450560",
+      "title": "Transcendental Jitters",
+      "description": "Makes a connection between the detritus of the body, the stuff (skin, hair, bacteria) that we constantly shed and exchange with our environment, where we exist as a mobile collaborative colony of cells, and the abstracted world of sensation where we perceive ourselves as one. The dynamics engine simulates \u201cBrownian\u201d motion (the jittery motion of microscopic particles in fluid) to animate nail clippings on a two dimensional plane.",
+      "upload_date": "20150201",
+      "thumbnail": "https://i.vimeocdn.com/video/505468862-8bd4e5481db93ab2e1535d4e9b9a945a61edb8236411ec0c100559a5015b5798-d_640?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "118448999",
+      "title": "Mind The Gap",
+      "description": "On a seven week study trip overseas in August - October 2010, I went to 9 cities (San Francisico, New York, Philadelphia, Washington, New Orleans, Kansas City, London, Antwerp and Hong Kong) and visited six schools and a plethora of galleries and museums - taking some 2000+ photos.  Contemporary social horror is sitting down with a friend recently returned from travel with a hard drive full of photos - at least in the days of the analogue holiday snap you knew what you had to endure and some idea of how long it would take from the size of the stack of photos or the number of slide carousels....\n\nTo distill the experience I decided to revisit a process I had initially developed for fellow artist Martin Walch.  Martin had been doing a project of taking time lapse photos out his window over some years, and we developed a simple algorithm to determine the pacing and cross dissolve rate of this sequence of photos using python and the python imaging library PIL, based on calculating a metric of difference between successive images (we tried a bunch of different ones, but I think settled on a rms (root mean squared) difference summed over all pixels).\n\nI tried a different approach with this collection of images, rather than sticking to a temporal sequence I characterised the images by spliting them into four quarters and calculated an average luminance and r,g,b colour components for each image.  I then wrote some software which tried to calculate a trajectory through the images which minimized frame to frame discrepancies.  I was trying to approximate either a graphic match of form or an overall hue match between successive images.  The greater the discrepancy between successive images the longer the period each image is visible - so at some times there may be up to ten images super imposed.\n\nThe effect starts with a fairly smooth flow of low contrast imagery gradually becomming more chaotic.  The sound comes from a CSound granular synthesis instrument call Schedkwen using recordings of the ubiquitous underground train announcement from London and Hong Kong - \"Mind the Gap\".",
+      "upload_date": "20150201",
+      "thumbnail": "https://i.vimeocdn.com/video/505466797-1fe33a37badefa3fe52d962f2554404cd95a2dbc9a8636b1f9925d490587031f-d_640?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "118334030",
+      "title": "13 Parallel Lines Closeup",
+      "description": "Close up of 13 parallel lines drawn with a modified Makelangelo drawing machine.  Coded in plotdevice.io, and converted to gcode, it is the result of a Sol Lewitt inspired exploration of parallel lines.",
+      "upload_date": "20150131",
+      "thumbnail": "https://i.vimeocdn.com/video/505353288-88072fc830c332eb66bf5e6d94b861c96427f318eac025de31a214c5a43b3bca-d_640?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "118306024",
+      "title": "13 Parallel Lines - Documentation",
+      "description": "Drawing machine from a recent exhibition - drawing machine is a modified Makelangelo, custom software generated with plotview.io and converted to gcode.  The end result of an exploration based on Sol Lewitt's methodologies.",
+      "upload_date": "20150130",
+      "thumbnail": "https://i.vimeocdn.com/video/505309211-e46b52bcef87e36c153c6e49a33ae27e22d282e9723b16d0626076bcd2acde41-d_640?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "75275650",
+      "title": "Conversations In The Dark",
+      "description": "Hybrid documentation (photographic and digital) of a generative software art installation - \"Conversations in the Dark\".  This work was installed in the Rosny Barn as part of the Dark Mofo Festival June 2013 in Hobart, Tasmania.  \n\n\u201cConversations in the Dark\u201d, invites you to undertake a journey inwards, beneath the exoskeleton of possessions, the carapace of social and professional identity, to the interior where we have many, diverse and often conflicted voices. A recent article in New Scientist  talks about how our thinking processes developed through conversation and retain many of its qualities.\n\nWhen the eye and ear turn inwards to this interior space, we begin a journey towards dreams and oblivion.  This work contemplates this space of thought and image, but it is a metaphorical rather than a factual journey, its not trying to illustrate or visualise some theory of mind, but is closer to being a collection of anecdotes and personal observations.  \n\nA review of the artwork by Erin Sickler can be found in Artlink Vol33 no 3, http://www.artlink.com.au/articles/4019/conversations-in-the-dark-bill-hart/",
+      "upload_date": "20130923",
+      "thumbnail": "https://i.vimeocdn.com/video/449789828-f63beb357c22297ffc70aac42a2d0428bcc99cfc69182c8485227215848f2faa-d_640?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "69047988",
+      "title": "\"Conversations in the Dark\" - documentation",
+      "description": "\"Conversations in the Dark\" was a 2 channel rear projection generative artwork installed in the Rosny Barn as part of Dark MOFO 2013, Hobart Tasmania",
+      "upload_date": "20130624",
+      "thumbnail": "https://i.vimeocdn.com/video/441638291-773a6d70dd1dad68a9122af1f0a53b6d4a31c524fc734b5f684141aff9faa088-d_640?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "61056676",
+      "title": "13@50",
+      "description": "Sketch for a larger work 50 @ 50, this one has 13 images rather than 50. Thirteen sets of images taking using 7 synchronised cameras. Each set of images analysed and turned into a point cloud using VisualSFM software. The pointclouds then cleaned and aligned using CloudCompare. Points in successive clouds were then cross correlated to find matching positions, and an animation engine used to animate the points between key images. The flickering is caused by modulating the normals.\nIts kind of a self portrait, but an attempt to create a dynamic shifting uncertain one, a cloud of potential personalities and people.",
+      "upload_date": "20130304",
+      "thumbnail": "https://i.vimeocdn.com/video/424133922-63df3d72dc7c02a677e33aa067f285af5a39811afb668ec7dee40c6f264d0854-d_640?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "28299324",
+      "title": "The writing machine",
+      "description": "Documentation of a prototype visualisation of the The Writing Machine, a software art project from 2001",
+      "upload_date": "20110829",
+      "thumbnail": "https://i.vimeocdn.com/video/188667893-2c8c818894650e79ba6d7b6bfba424a02ae2c0b2498edfd83caa37efe92a8adb-d_640?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "28285796",
+      "title": "Faith in Reason",
+      "description": "This work evolved from my earliest experiments with animation of text to form images. It is a meditation on the enlightenment belief in the power of pure logic to act upon the world, the transformation of the abstract thought of symbolic logic to the manifestation of powerful physical objects, tools that enhance our abilities to control and influence the world around us. The glyphs are hand drawn symbols, the roman and greek alphabets, and other common mathematical symbols.",
+      "upload_date": "20110828",
+      "thumbnail": "https://i.vimeocdn.com/video/188568308-dc433af59fa073fc48c659846fcf7594ec306261e79586949605d54aace63560-d_640?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "28284280",
+      "title": "DIaletic Seepage",
+      "description": "In Dialectic Seepage I take two opposing views on the fundamentals of language and subject them to a symbol processing system where the words and grammar are reduced to symbols, manipulated and reconstituted, to observe the semantic distortion.",
+      "upload_date": "20110828",
+      "thumbnail": "https://i.vimeocdn.com/video/188557937-7e72e60d7f2e8dccfc9ed22ff073dacf7e4af0384f02d130c981814374a0e155-d_640?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "28260430",
+      "title": "In the Guise of Thought - Front Panel",
+      "description": "In the Guise of Thought is an installation consisting of a centrally suspended screen with high definition projections on either side and six channels of audio.  \n\nBoth the sound and imagery are software generated in realtime.   It was first exhibited at CAST gallery in North Hobart, Tasmania in Feburary / March 2011.",
+      "upload_date": "20110828",
+      "thumbnail": "https://i.vimeocdn.com/video/188391007-41f339a81fe4c7a19b80b1ff6644c3155c7afc9ed2afb2922b2de56441c26a9a-d_640?region=us",
+      "metadata_status": "oembed"
+    },
+    {
+      "id": "28259357",
+      "title": "In the Guise of Thought - Rear Panel",
+      "description": "In the Guise of Thought is an installation consisting of a centrally suspended screen with high definition projections on either side and six channels of audio.  Both the sound and imagery are software generated in realtime.   \n\nIt was first exhibited at CAST gallery in North Hobart, Tasmania in Feburary / March 2011.",
+      "upload_date": "20110828",
+      "thumbnail": "https://i.vimeocdn.com/video/188383535-4dbdd17841939415a1aea204ea8eeb9bd56151cfe05e4648a479a0ff28272368-d_640?region=us",
+      "metadata_status": "oembed"
+    }
+  ]
+}

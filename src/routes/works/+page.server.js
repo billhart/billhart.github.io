@@ -1,0 +1,1 @@
+import { works } from '#lib/server/content.js'; export const load = () => ({ works: works.filter(w => w.slug !== 'front-page') });

@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "publii": 9,
+    "sql_tables": {
+      "upload": 694,
+      "node_revisions": 174,
+      "wysiwyg_imageupload_entity": 84,
+      "image": 159,
+      "term_node": 509,
+      "files": 928,
+      "url_alias": 139,
+      "node": 174,
+      "content_type_video": 38,
+      "term_data": 74
+    },
+    "vimeo_enriched": 21,
+    "vimeo_entries": 21,
+    "works": 188,
+    "media_copied": 154
+  },
+  "missing_media": [
+    "some-initial-gallery-installation-models:wysiwyg:58"
+  ],
+  "unsupported_embeds": [],
+  "conflicts": [],
+  "skipped_unpublished": [],
+  "vimeo_status": "imported",
+  "pending_video_media": []
+}

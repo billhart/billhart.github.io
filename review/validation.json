@@ -1,0 +1,30 @@
+{
+  "works": 188,
+  "vimeo_metadata_records": 21,
+  "local_videos": 27,
+  "video_bytes": 852777983,
+  "largest_video_bytes": 76392224,
+  "missing_original_image": "wysiwyg_imageupload:58",
+  "browser_checks": [
+    "desktop homepage",
+    "SVG graph pause, drag and navigation",
+    "mobile menu and search at 390px",
+    "Vimeo player loads",
+    "local H.265 plays",
+    "Sveltia local-repository login screen"
+  ],
+  "prerendered_pages_checked": 710,
+  "missing_local_targets": 0,
+  "static_output_bytes": 904756795,
+  "checks": {
+    "svelte_check": "0 errors, 0 warnings",
+    "graph_tests": 2,
+    "migration_tests": 3,
+    "idempotence": "passed"
+  },
+  "dependency_audit": {
+    "advisory": "GHSA-fc5q-39xc-vjpf",
+    "package": "picomatch",
+    "scope": "Build tooling only; the deployed static site accepts no glob expressions. No compatible patched version reported by npm audit."
+  }
+}

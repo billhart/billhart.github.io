@@ -1,0 +1,1 @@
+<script>import WorkList from '#lib/components/WorkList.svelte'; let { data } = $props();</script><svelte:head><title>{data.tag.label} — Bill Hart</title></svelte:head><WorkList works={data.works} title={data.tag.label} intro="Follow an idea through the archive. Explore the tag navigator to find related themes." />
