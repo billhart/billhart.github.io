@@ -74,18 +74,28 @@ def upload(uploads, account_id):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--upload', metavar='ACCOUNT_ID', help='Upload to billhart-media, prompting for R2 S3 credentials')
+    parser.add_argument('--upload', nargs='?', const='', metavar='ACCOUNT_ID',
+                        help='Upload to billhart-media. Omit the ID to enter it at the prompt.')
     args = parser.parse_args()
+    account_id = args.upload
+    if account_id is not None:
+        if not sys.stdin.isatty():
+            parser.error('Run the upload in your own Terminal to enter your R2 credentials.')
+        if not account_id:
+            account_id = input('Cloudflare Account ID (dashboard → Copy account ID): ')
+        account_id = account_id.strip().lower()
+        if not re.fullmatch(r'[a-f0-9]{32}', account_id):
+            parser.error('Copy the Account ID from your Cloudflare dashboard. It is 32 hexadecimal characters. '
+                         'Run again with --upload and paste it when prompted.')
+
     uploads = list(load_uploads())
     size = sum(obj['bytes'] for _, _, obj in uploads)
     print(f'{len(uploads)} verified files ({size / 1e6:.1f} MB) for {BUCKET}/media/video/', flush=True)
-    if args.upload:
-        if not re.fullmatch(r'[a-f0-9]{32}', args.upload):
-            parser.error('Provide the 32-character hexadecimal Cloudflare Account ID.')
-        upload(uploads, args.upload)
-        print('Run npm run media:check to verify playback through media.billh.art.')
+    if account_id is not None:
+        upload(uploads, account_id)
+        print('Once the bucket’s media.billh.art custom domain is Active, run npm run media:check.')
     else:
-        print('To copy these files to R2, run again with --upload ACCOUNT_ID.')
+        print('To copy these files to R2, run again with --upload and follow the Terminal prompts.')
 
 
 if __name__ == '__main__':

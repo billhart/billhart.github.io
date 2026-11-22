@@ -144,16 +144,15 @@ The workflow builds on pushes to `master` or `main` and publishes `build-pages/`
 ### Set up and populate R2
 
 1. Enable R2 in the Cloudflare account that will manage DNS for `billh.art`. Create a **Standard** bucket named `billhart-media`, using the default jurisdiction. Add `media.billh.art` under **Settings → Custom Domains** on the bucket once the zone is active. Preserve the GitHub Pages records and DNS verification records when changing nameservers. The current MX records point to Namecheap free email forwarding, which depends on Namecheap DNS. If you use that forwarding, record your aliases and destinations and arrange replacement forwarding before switching nameservers. [Cloudflare custom-domain setup](https://developers.cloudflare.com/r2/buckets/public-buckets/#add-your-domain-to-cloudflare) · [Namecheap forwarding requirements](https://www.namecheap.com/support/knowledgebase/article.aspx/308/2214/how-to-set-up-free-email-forwarding/)
-2. Create an R2 **Object Read & Write** token scoped to `billhart-media`, with a short expiry if available. Keep the Access Key ID and Secret Access Key for the Terminal prompts. The Account ID is shown on the R2 dashboard. [R2 S3 credentials](https://developers.cloudflare.com/r2/api/tokens/)
-3. From this directory, run the upload command below in your own Terminal. It validates the local files against `archive-video-objects.json` and copies only those files to the `media/video/` prefix. It can resume a partial upload and refuses to overwrite a different object under an existing key.
+2. Create an R2 **Object Read & Write** token scoped to `billhart-media`, with a short expiry if available. Keep the Access Key ID and Secret Access Key for the hidden Terminal prompts. For the first prompt, use **Copy account ID** in the Cloudflare dashboard search. [R2 S3 credentials](https://developers.cloudflare.com/r2/api/tokens/) · [Find your Cloudflare Account ID](https://developers.cloudflare.com/fundamentals/account/find-account-and-zone-ids/#copy-your-account-id)
+3. From this directory, run the upload command in your own Terminal. You can do this as soon as the bucket exists. It validates the local files and copies them to the `media/video/` prefix. It can resume a partial upload and refuses to overwrite a different object under an existing key.
 
 ```sh
 .venv/bin/python -m pip install boto3  # if not installed in the project environment
-.venv/bin/python scripts/upload_archive_videos.py --upload YOUR_CLOUDFLARE_ACCOUNT_ID
-npm run media:check
+.venv/bin/python scripts/upload_archive_videos.py --upload
 ```
 
-The R2 credentials are for uploading. The Pages workflow only needs public read access at the media hostname.
+After upload and once the bucket’s custom domain is **Active**, run `npm run media:check`. The Pages workflow uses public read access at the media hostname.
 
 1. Review the R2 migration branch and verify that `npm run media:check` passes.
 2. In repository **Settings → Pages**, select **GitHub Actions** as the build source before merging the migration into `master`.
