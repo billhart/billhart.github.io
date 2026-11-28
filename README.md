@@ -34,7 +34,7 @@ Local preview, local CMS editing, builds, existing Vimeo embeds, and public Vime
 
 GitHub write authentication is needed for remote pushes/deployment. Configure it through GitHub Desktop, GitHub CLI (`gh auth login` and `gh auth setup-git`), or an SSH key used by this repository’s remote. Do not put tokens in scripts or commit them. For the initial push that adds `.github/workflows/deploy.yml`, your authentication must also allow workflow changes; a fine-grained token needs Contents and Workflows write access to this repository. A GitHub website login alone does not authenticate terminal Git.
 
-Sveltia’s **Sign In Using Access Token** is separate from terminal Git authentication; its GitHub backend needs repository Contents read/write (and Pull requests read/write if using editorial workflow). OAuth sign-in requires a configured authenticator; the project currently has no OAuth service. Local folder editing bypasses GitHub authentication and saves to disk.
+Sveltia’s **Sign In with GitHub** uses the Bill Hart Sveltia CMS GitHub App. **Sign In Using Access Token** is also available and needs repository Contents read/write. Both are separate from terminal Git authentication. Local folder editing saves to disk without a GitHub sign-in.
 
 Private/restricted Vimeo metadata or account operations would require appropriate Vimeo authentication, but none is needed for the imported public videos.
 
@@ -75,7 +75,7 @@ The generated `build/` is a standalone static site. No database, PHP server, or 
 
 Use Chromium for Sveltia's local folder workflow. Open `/admin/`, choose the local repository option and select **this project root**, containing `src/` and `static/`. Save Markdown in `src/content/works/`; media uploads go to `static/media/uploads/`. The editor does not automatically push local edits.
 
-The CMS points to `billhart/billhart.github.io`, branch `master`. GitHub token sign-in is supported by Sveltia. OAuth needs a deployed [Sveltia CMS Authenticator](https://github.com/sveltia/sveltia-cms-auth) and `backend.base_url`; no OAuth credentials have been configured. [Sveltia's GitHub documentation](https://sveltiacms.app/en/docs/backends/github) explains both options.
+Use **Sign In with GitHub** at the [live CMS](https://billh.art/admin/). Published edits commit to `master` in `billhart/billhart.github.io` and trigger the Pages deployment. The GitHub App is scoped to that repository with Contents read/write and Metadata read. Its callback uses the [Sveltia CMS Authenticator](https://github.com/sveltia/sveltia-cms-auth) Worker identified by `backend.base_url` in `static/admin/config.yml`. The Worker accepts `billh.art` and stores `GITHUB_CLIENT_SECRET` as a Cloudflare secret.
 
 Set `vimeo_id` to add a click-to-load Vimeo player with `dnt=1`. Existing imported `<VimeoEmbed />` components are retained. `video_file` accepts a root-relative media path or hosted HTTPS URL. `archive_video` preserves the original Drupal path; it is not a playable URL. Videos without an online copy are identified on their pages.
 

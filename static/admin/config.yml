@@ -4,8 +4,7 @@ backend:
   name: github
   repo: billhart/billhart.github.io
   branch: master
-# To enable OAuth, deploy Sveltia CMS Authenticator and add backend.base_url.
-# Local folder access and GitHub token sign-in work without an OAuth service.
+  base_url: https://sveltia-cms-auth.dr-bill-hart.workers.dev
 site_url: https://billh.art
 media_folder: static/media/uploads
 public_folder: /media/uploads
