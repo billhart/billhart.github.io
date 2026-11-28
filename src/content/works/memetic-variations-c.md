@@ -14,9 +14,10 @@ summary: Screen capture from Memetic Variations 2003 mpeg4 After developing some
   with OpenGL and C++ working on the writing machine , I decided as the start of my
   PhD project to have another try at re-implementing the animation words as a
 archive_video: files/videos/video/Memetic-variations-screen-capture.mp4
-featured_image: /media/archive/video_thumbs/872/video-thumb-for--5.jpg
+featured_image: "/media/archive/img/memetic-variations-screen.jpg"
 slug: memetic-variations-c
 video_file: /media/video/memetic-variations-c.mp4
+media_poster: "/media/archive/video_thumbs/872/video-thumb-for--5.jpg"
 ---
 
 Screen capture from *Memetic Variations* 2003 mpeg4

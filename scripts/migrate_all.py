@@ -211,8 +211,13 @@ def migrate(args):
     manifest_path = out/'migration-manifest.json'
     old = json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
     manifest = dict(old)
+    redirects_path = out/'src/lib/server/work-redirects.json'
+    retired_works = json.loads(redirects_path.read_text()) if redirects_path.exists() else {}
     for w in works:
-        meta = w['meta']; soup = BeautifulSoup(w['html'],'html.parser')
+        meta = w['meta']
+        if meta['slug'] in retired_works:
+            continue
+        soup = BeautifulSoup(w['html'],'html.parser')
         for elem in soup.select('script, style, object, embed'):
             if elem.name in ('object','embed'): report['unsupported_embeds'].append(meta['slug'])
             elem.decompose()
@@ -271,13 +276,13 @@ def migrate(args):
     (out/'src/lib/server').mkdir(parents=True,exist_ok=True)
     (out/'src/lib/server/legacy-aliases.json').write_text(json.dumps(aliases,indent=2))
     # Only remove stale, unchanged machine-generated entries; preserve user edits.
-    current_files = {w['meta']['slug']+'.md' for w in works}
+    current_files = {w['meta']['slug']+'.md' for w in works if w['meta']['slug'] not in retired_works}
     for name, digest in old.items():
         target = content/name
         if name not in current_files and target.exists() and hashlib.sha256(target.read_bytes()).hexdigest() == digest:
             target.unlink(); manifest.pop(name,None)
     manifest_path.write_text(json.dumps(manifest,indent=2))
-    report['counts']['works'] = len(works); report['counts']['media_copied'] = len(media_seen)
+    report['counts']['works'] = len(current_files); report['counts']['media_copied'] = len(media_seen)
     report['missing_media'] = sorted(set(report['missing_media']))
     report['unsupported_embeds'] = sorted(set(report['unsupported_embeds']))
     (out/'migration-report.json').write_text(json.dumps(report,indent=2))

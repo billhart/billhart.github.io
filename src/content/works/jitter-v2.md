@@ -12,9 +12,10 @@ summary: Jitter is part of the Memetic Variations quartet. Jitter uses brownian 
   (the implementation is similar to brownian.py to animate images of fingernails.
   The fingernails form images of symbols by a simple algorithm which slows down the
 archive_video: files/videos/video/jitter2.mp4
-featured_image: /media/archive/video_thumbs/883/video-thumb-for--2.jpg
+featured_image: "/media/archive/img/jitter02179.jpg"
 slug: jitter-v2
 video_file: /media/video/jitter-v2.mp4
+media_poster: "/media/archive/video_thumbs/883/video-thumb-for--2.jpg"
 ---
 
 *Jitter* is part of the *Memetic Variations* quartet. Jitter uses brownian motion, (the implementation is similar to [brownian.py](http://svn.python.org/projects/python/branches/release24-maint/Demo/tkinter/guido/brownian.py "Brownian motion demo from python distribution") to animate images of fingernails. The fingernails form images of symbols by a simple algorithm which slows down the motion when an object is over a darker (reversed to become lighter in the animation) part of the source image, as though it was sticky.

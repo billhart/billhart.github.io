@@ -8,12 +8,7 @@ summary: Drawing machine from a recent exhibition - drawing machine is a modifie
   Makelangelo, custom software generated with plotview.io and converted to gcode.  The
   end result of an exploration based on Sol Lewitt's methodologies.
 slug: 13-parallel-lines-documentation
+featured_image: "/media/video-posters/13-parallel-lines-documentation.webp"
 ---
 
-<script>
-  import VimeoEmbed from "#lib/components/VimeoEmbed.svelte";
-</script>
-
 Drawing machine from a recent exhibition - drawing machine is a modified Makelangelo, custom software generated with plotview.io and converted to gcode. The end result of an exploration based on Sol Lewitt's methodologies.
-
-<VimeoEmbed id="118306024" />

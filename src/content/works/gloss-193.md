@@ -1,5 +1,5 @@
 ---
-title: Gloss
+title: "Gloss (print)"
 date: '2010-07-21'
 updated: '2010-07-21'
 source: drupal
@@ -10,9 +10,11 @@ tags:
 - prints
 summary: Gloss 2OO9 Inkjet print on archival paper Edition of 5 112 x 72 cm
 slug: gloss-193
+featured_image: "/media/archive/img/1/Gloss.jpg"
+zoom_viewer: "/media/archive/prints/gloss/morgan-2.html"
 ---
 
-*[![](/media/archive/img/1/Gloss.jpg)Gloss](/gloss-zoomable/)*  
+*Gloss*\
 2OO9  
 Inkjet print on archival paper  
 Edition of 5  

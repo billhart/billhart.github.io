@@ -13,9 +13,10 @@ summary: 'Depicts an ongoing exchange of observations and distillations of knowl
   about the world between father and son. The text comes from a collection of quotations
   about art and science compiled by Jason Newquist The two figures are rendered '
 archive_video: files/videos/video/sense.mp4
-featured_image: /media/archive/video_thumbs/898/video-thumb-for--4.jpg
+featured_image: "/media/archive/img/sense.jpg"
 slug: communal-sense
 video_file: /media/video/communal-sense.mp4
+media_poster: "/media/archive/video_thumbs/898/video-thumb-for--4.jpg"
 ---
 
 Depicts an ongoing exchange of observations and distillations of knowledge about the world between father and son. The text comes from a collection of quotations about art and science compiled by [Jason Newquist](http://www.ashep.com/archive/loQtus/quoteqq.html) The two figures are rendered with the text of the quotations, as a quotation emerges, the individual text elements rise from the surface of the two figures, form the quotation and then move forward in image space. Streams of quotations move forward and as they become larger, the words are increasingly affected by optical flow measured by a small camera mounted in the screen frame. The viewer must remain still in order to be able to read the quotations, alternately they can gesture and sweep the words away.

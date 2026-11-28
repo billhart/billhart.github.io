@@ -1,9 +1,12 @@
 <script>
   import '../app.css';
+  import { afterNavigate } from '$app/navigation';
   import { page } from '$app/state';
   let { children } = $props();
   let menuOpen = $state(false);
-  $effect(() => { page.url.pathname; menuOpen = false; });
+  afterNavigate(({ from, to }) => {
+    if (from?.url.pathname !== to?.url.pathname) menuOpen = false;
+  });
 </script>
 <svelte:head>
   <link rel="stylesheet" href="/assets/css/style.css" />
@@ -14,16 +17,23 @@
 <a class="skip-link" href="#content">Skip to content</a>
 <div class="site-container">
   <header class="top" id="top">
-    <a class="logo" href="/">Bill Hart - Art and Technology</a>
+    <a class="logo" href="/" aria-current={page.url.pathname === '/' ? 'page' : undefined}>Bill Hart - Art and Technology</a>
     <button class="menu-toggle" aria-controls="navigation" aria-expanded={menuOpen} onclick={() => menuOpen = !menuOpen}>Menu</button>
-    <nav id="navigation" class="navbar" class:open={menuOpen} aria-label="Main navigation">
+    <nav id="navigation" class={['navbar', { open: menuOpen }]} aria-label="Main navigation">
       <ul class="navbar__menu">
-        <li><a href="/" aria-current={page.url.pathname === '/' ? 'page' : undefined}>home</a></li>
-        <li class="has-submenu"><a href="/my-practice/">about</a><ul class="navbar__submenu"><li><a href="/my-practice/">My Practice</a></li><li><a href="/curriculum-vitae/">Curriculum Vitae</a></li><li><a href="/phd/">PhD</a></li></ul></li>
-        <li><a href="/works/">art works & archive</a></li>
-        <li><a href="/explore/">tag navigator</a></li>
-        <li><a href="/services/">services</a></li>
-        <li><a href="/tags/tinkering/">tinkering</a></li>
+        <li class="has-submenu">
+          <a href="/my-practice/">About</a>
+          <ul class="navbar__submenu">
+            <li><a href="/my-practice/">My Practice</a></li>
+            <li><a href="/curriculum-vitae/">Curriculum Vitae</a></li>
+            <li><a href="/phd/">PhD</a></li>
+          </ul>
+        </li>
+        <li><a href="/explore/">Tag Navigator</a></li>
+        <li><a href="/works/">Archive</a></li>
+        <li><a href="/tags/art-works/">Art Works</a></li>
+        <li><a href="/tags/writing/">Writing</a></li>
+        <li><a href="/tags/tinkering/">Tinkering</a></li>
       </ul>
     </nav>
   </header>

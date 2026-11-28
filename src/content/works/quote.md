@@ -12,9 +12,10 @@ tags:
 summary: '"Quote" starts from two quotations about language. The first by Noam Chomsky
   is:'
 archive_video: files/videos/video/quote.mp4
-featured_image: /media/archive/video_thumbs/879/video-thumb-for--5.jpg
+featured_image: "/media/archive/img/quote00001.jpg"
 slug: quote
 video_file: /media/video/quote.mp4
+media_poster: "/media/archive/video_thumbs/879/video-thumb-for--5.jpg"
 ---
 
 "Quote" starts from two quotations about language. The first by [Noam Chomsky](http://www.chomsky.info/ "Noam Chomsky website") is:

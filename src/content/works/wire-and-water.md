@@ -6,6 +6,7 @@ source: merged
 tags:
 - '1992'
 - art works
+- analogue
 - video
 summary: This is an analogue video I made as a second year BFA student - its still
   a favourite of mine. You don't have to have sophisticated digital technology to
@@ -15,13 +16,9 @@ featured_image: /media/posts/4/wire_and_water_large.jpg
 slug: wire-and-water
 legacy_nid: 65
 vimeo_id: '118452222'
+archive_video: "files/videos/video/wire_and_water.mp4"
+media_poster: "/media/archive/video_thumbs/870/video-thumb-for--1.jpg"
 ---
-
-<script>
-  import VimeoEmbed from "#lib/components/VimeoEmbed.svelte";
-</script>
-
-<VimeoEmbed id="118452222" />
 
 This is an analogue video I made as a second year BFA student - its still a favourite of mine.
 

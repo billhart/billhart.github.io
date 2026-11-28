@@ -12,9 +12,10 @@ summary: This is some not great documentation of an a peice I made after the fir
   version of memetic variations in 2003. Its not great because it is done as a screen
   capture on my not very fast laptop, and while the frame rate is low, it also affec
 archive_video: files/videos/video/jitterv1.mp4
-featured_image: /media/archive/video_thumbs/884/video-thumb-for--4.jpg
+featured_image: "/media/archive/img/jitterv1.jpg"
 slug: jitter-v1-early-work
 video_file: /media/video/jitter-v1-early-work.mp4
+media_poster: "/media/archive/video_thumbs/884/video-thumb-for--4.jpg"
 ---
 
 This is some not great documentation of an a peice I made after the first version of memetic variations in 2003. Its not great because it is done as a screen capture on my not very fast laptop, and while the frame rate is low, it also affects the algorithim which doesn't seem to form the image as well. Not that the programatic version every really worked that well either. On the positive side the documentation doesn't show some of the artefacts that developed.

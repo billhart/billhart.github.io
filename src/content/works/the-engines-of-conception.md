@@ -11,9 +11,11 @@ tags:
 summary: The Engines of Conception 2OO9 Inkjet print on archival paper Edition of
   5 112 x 72 cm
 slug: the-engines-of-conception
+featured_image: "/media/archive/img/1/The_Engines_Of_Conception.jpg"
+zoom_viewer: "/media/archive/prints/gloss/typewriter2.html"
 ---
 
-*[![](/media/archive/img/1/The_Engines_Of_Conception.jpg)The Engines of Conception](/the-engines-of-conception-zoomable/)*  
+*The Engines of Conception*\
 2OO9  
 Inkjet print on archival paper  
 Edition of 5  

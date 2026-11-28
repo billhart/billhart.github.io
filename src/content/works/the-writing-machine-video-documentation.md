@@ -13,9 +13,10 @@ summary: This is video documentation (shot with a video camera off screen rather
   screen capture), of a project I worked on with Patrick Clancy called "The Writing
   Machine".
 archive_video: files/videos/video/twm-storm.mp4
-featured_image: /media/archive/video_thumbs/887/video-thumb-for--4.jpg
+featured_image: "/media/archive/img/twm-storm.jpg"
 slug: the-writing-machine-video-documentation
 video_file: /media/video/the-writing-machine-video-documentation.mp4
+media_poster: "/media/archive/video_thumbs/887/video-thumb-for--4.jpg"
 ---
 
 This is video documentation (shot with a video camera off screen rather than screen capture), of a project I worked on with [Patrick Clancy](http://www.patrickclancy.org "Patrick Clancy personal website") called "The Writing Machine". The Writing Machine was a concept developed by Pat, which in his words :

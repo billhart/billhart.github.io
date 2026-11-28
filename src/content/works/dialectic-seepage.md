@@ -13,15 +13,12 @@ summary: 'Takes two quotes, one by Noam Chomsky from the 1970’s at the height 
   acceptance of his theory of universal grammar: Language is a process of free creation,
   its laws and principles are fixed, but the manner in which the principles of g'
 archive_video: files/videos/video/seepage.mp4
-featured_image: /media/archive/video_thumbs/896/video-thumb-for--4.jpg
+featured_image: "/media/archive/img/seepage.jpg"
 slug: dialectic-seepage
 vimeo_id: '28284280'
 video_file: /media/video/dialectic-seepage.mp4
+media_poster: "/media/archive/video_thumbs/896/video-thumb-for--4.jpg"
 ---
-
-<script>
-  import VimeoEmbed from "#lib/components/VimeoEmbed.svelte";
-</script>
 
 Takes two quotes, one by Noam Chomsky from the 1970’s at the height of the acceptance of his theory of universal grammar:
 
@@ -40,5 +37,3 @@ In Dialectic Seepage I take these two opposing views on the fundamentals of lang
 Each of the quotes is taken through a number of pathways of different lengths and then all the words collected and collated to form a collection of around 1000 words. The animation engine is based on the dynamics of damped springs for the foreground text and under damped springs for the background text, the animation is in three dimensions viewed from an orthographic perspective. The damped spring dynamics for the foreground text (the manipulated quotation) cause it to align and become readable, while the background text continues to move and pulse - a sea of latent meaning.
 
 Language translation has been mechanised to the extent whereby the translations are intelligible but idiosyncratic, it reveals something of the underlying syntactical structure of different languages in a way that human based translation doesn’t, it also allows untranslatable concepts to ‘leak’ from one language to another, and meanings to drift and reform, like a variation of a literary “cut-up” technique. Dialectic Seepage is a dialectic engine, taking opposing opinions on the fundamentals of linguistic cognition and subjecting them to semantic torture to reveal a truth.
-
-<VimeoEmbed id="28284280" />

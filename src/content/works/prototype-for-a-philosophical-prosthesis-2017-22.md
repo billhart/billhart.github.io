@@ -19,12 +19,6 @@ slug: prototype-for-a-philosophical-prosthesis-2017-22
 vimeo_id: '202497054'
 ---
 
-<script>
-  import VimeoEmbed from "#lib/components/VimeoEmbed.svelte";
-</script>
-
-<VimeoEmbed id="202497054" />
-
 > *My personal experience that the task of simulating vision and speech can reveal hidden things about human function inspired the notion that the computer can function as a sort of philosophical prosthesis.*
 >
 > David Rokeby, 2003 [The Computer as a Prosthetic Organ of Philosophy](http://www.dichtung-digital.de/2003/issue/3/Rokeby.htm)

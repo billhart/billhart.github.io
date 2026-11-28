@@ -14,9 +14,10 @@ summary: Documentation of an early version of words of art. I've constructed an 
   of art using as a source the " words of art " web site compiled by Robert Belton.
   I wrote a python script to extract the links from the pages and construct a li
 archive_video: files/videos/video/swarm.mp4
-featured_image: /media/archive/video_thumbs/877/video-thumb-for--5.jpg
+featured_image: "/media/archive/img/swarm01101.jpg"
 slug: words-of-art-v0-1
 video_file: /media/video/words-of-art-v0-1.mp4
+media_poster: "/media/archive/video_thumbs/877/video-thumb-for--5.jpg"
 ---
 
 Documentation of an early version of *words of art.* I've constructed an ontology of art using as a source the "[words of art](http://web.ubc.ca/okanagan/creative/links/glossary.html "Words of Art") " web site compiled by Robert Belton. I wrote a python script to extract the links from the pages and construct a linked list of terms. I then used the [yahoo web api with python](http://pysearch.sourceforge.net/ "python yahoo api") to write a script that determines some qualities of each of the terms (colour, hue, gravity "importance" etc) by counting the hits for proximity searches (how near a search word is to the key term). I used a similar approach to the "nodebox" people with their [prism](http://nodebox.net/code/index.php/Prism "Prism") project, using yahoo rather than google as the search engine, because google requires soap and pysoap seems buggy and yahoo lets you do 5000 searches per day per IP whereas google only lets you do 1000 per license.

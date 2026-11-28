@@ -10,17 +10,12 @@ tags:
 - video
 summary: am I still here... 1991 mpeg4 First year art school angst.
 archive_video: files/videos/video/Am_I_Still_Here.mp4
-featured_image: /media/archive/video_thumbs/868/video-thumb-for--3.jpg
+featured_image: "/media/archive/img/Am_I_Still_Here_large.jpg"
 slug: am-i-still-here
 vimeo_id: '118452223'
+media_poster: "/media/archive/video_thumbs/868/video-thumb-for--3.jpg"
 ---
-
-<script>
-  import VimeoEmbed from "#lib/components/VimeoEmbed.svelte";
-</script>
 
 *am I still here...* 1991 mpeg4
 
 First year art school angst.
-
-<VimeoEmbed id="118452223" />

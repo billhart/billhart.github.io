@@ -14,9 +14,10 @@ summary: 'A completely rewritten version of the words of art project.  This too
   rewrite from scratch.  The issue with flocking algorithms is that they are an N
   * '
 archive_video: files/videos/video/flock-08.mp4
-featured_image: /media/archive/video_thumbs/894/video-thumb-for--2.jpg
+featured_image: "/media/archive/img/flock08.jpg"
 slug: words-of-art-v2
 video_file: /media/video/words-of-art-v2.mp4
+media_poster: "/media/archive/video_thumbs/894/video-thumb-for--2.jpg"
 ---
 
 A completely rewritten version of the words of art project.  This took some time, I initially tried hacking the Crogai c++ classes, but in the end decided to rewrite from scratch.  The issue with flocking algorithms is that they are an N \* N problem.  A flock size of 20 requires 400 interactions between members, 400 members requires 160,000.  The solution is to partition the space the entities are in and limit the maximum flock size.

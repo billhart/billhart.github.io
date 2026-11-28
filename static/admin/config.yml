@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+
 backend:
   name: github
   repo: billhart/billhart.github.io
@@ -16,15 +18,22 @@ collections:
     preview_path: '{{slug}}/'
     fields:
       - {name: title, label: Title, widget: string}
-      - {name: date, label: Date, widget: datetime, format: YYYY-MM-DD, time_format: false, required: false}
-      - {name: updated, label: Updated, widget: datetime, format: YYYY-MM-DD, time_format: false, required: false}
+      - {name: date, widget: hidden}
+      - {name: updated, widget: hidden}
       - {name: source, label: Source, widget: select, options: [drupal, publii, vimeo, merged, original], default: original}
       - {name: legacy_nid, label: Legacy Drupal ID, widget: number, required: false}
       - {name: vimeo_id, label: Vimeo ID, widget: string, required: false, pattern: ['^[0-9]*$', 'Use the numeric Vimeo ID']}
-      - {name: archive_video, label: Original archive video path, widget: hidden, required: false}
+      - {name: archive_video, label: Original archive video path, widget: hidden}
       - {name: video_file, label: Web video URL or local media file, widget: file, required: false}
       - {name: featured_image, label: Featured image, widget: image, required: false}
+      - {name: media_poster, label: Media button image, widget: image, required: false, hint: 'Use this when the video button needs a different still from the background artwork.'}
+      - {name: zoom_viewer, label: Zoom viewer path, widget: string, required: false, hint: 'A site path to the zoomable print viewer, such as /media/archive/old/prints/stickyfingers.html.'}
       - {name: image_caption, label: Image caption, widget: string, required: false}
-      - {name: tags, label: Tags, widget: list, default: []}
+      - name: tags
+        label: Tags
+        widget: list
+        required: false
+        default: []
+        hint: 'Enter one tag per row. Add a four-digit tag such as `2009` to set a work year.'
       - {name: summary, label: Summary, widget: text, required: false}
       - {name: body, label: Body, widget: markdown}

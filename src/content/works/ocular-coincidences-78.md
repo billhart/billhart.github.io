@@ -13,9 +13,10 @@ tags:
 summary: excerpt Ocular Coincidences mpeg4 2005 This was another iteration of "memetic
   variations", with several differences....
 archive_video: files/videos/video/eye1c.mp4
-featured_image: /media/archive/video_thumbs/881/video-thumb-for--2.jpg
+featured_image: "/media/archive/img/billhart-eye.jpg"
 slug: ocular-coincidences-78
 video_file: /media/video/ocular-coincidences-78.mp4
+media_poster: "/media/archive/img/eye.jpg"
 ---
 
 excerpt *Ocular Coincidences* mpeg4 2005

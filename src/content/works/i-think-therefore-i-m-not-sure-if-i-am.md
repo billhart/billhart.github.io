@@ -13,8 +13,10 @@ summary: I think therefore I'm not sure if I am... 2002 (76 x 125 cm) is an imag
   of the Barthesian notion that images can be reduced to texts. The same words can
   recon
 slug: i-think-therefore-i-m-not-sure-if-i-am
+featured_image: "/media/archive/print-stills/i-think-therefore-i-m-not-sure-if-i-am.webp"
+zoom_viewer: "/media/archive/old/prints/IthinkTherefore.html"
 ---
 
-[![Sticky Fingers](/media/archive/old/images/IthinkTherefore.jpg "I think therefore I'm not sure if I am...")I think therefore I'm not sure if I am...](/i-think-therefore-i-m-not-sure-if-i-am-zoomable/) 2002 (76 x 125 cm) is an image constructed from the text of Descartes' meditations.
+I think therefore I'm not sure if I am... 2002 (76 x 125 cm) is an image constructed from the text of Descartes' meditations.
 
 I've always been suspicious of the Barthesian notion that images can be reduced to texts. The same words can reconfigured to construct quite different meanings. Meaning is a subtle thread that lies outside of form.

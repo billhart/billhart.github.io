@@ -11,9 +11,10 @@ summary: At the moment I'm uncertain about proceeding with this work.  It is st
   reminiscent of The Writing Machine and uses a refined (and much more stable) engine
   based on openscenegraph and the stiff cloth simulation.  The text is taken from
 archive_video: files/videos/video/read.mp4
-featured_image: /media/archive/video_thumbs/875/video-thumb-for--3.jpg
+featured_image: "/media/archive/img/read04158.jpg"
 slug: exploration-readings-early-work
 video_file: /media/video/exploration-readings-early-work.mp4
+media_poster: "/media/archive/video_thumbs/875/video-thumb-for--3.jpg"
 ---
 
 At the moment I'm uncertain about proceeding with this work.  It is strongly reminiscent of *The Writing Machine* and uses a refined (and much more stable) engine based on openscenegraph and the stiff cloth simulation.  The text is taken from the australian gutenberg project's archive of writings about Australian and Antartic exploration.  It is made up of layers of text constructed to look like journal entries.  Disturbance cause the layers to move and interact.

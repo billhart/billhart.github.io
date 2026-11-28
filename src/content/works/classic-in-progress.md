@@ -14,9 +14,10 @@ summary: '"Classic" component of the memetic variations quartet manifestation. C
   because it uses spline based interpolation between keyframes generated from images
   using the fabulous python numarray package - I use numarray rather than numpy be'
 archive_video: files/videos/video/classic.mp4
-featured_image: /media/archive/video_thumbs/878/video-thumb-for--1.jpg
+featured_image: "/media/archive/img/classic00001.jpg"
 slug: classic-in-progress
 video_file: /media/video/classic-in-progress.mp4
+media_poster: "/media/archive/video_thumbs/878/video-thumb-for--1.jpg"
 ---
 
 "Classic" component of the memetic variations quartet manifestation. Classic because it uses spline based interpolation between keyframes generated from images using the fabulous python [numarray](http://numeric.scipy.org/ "Numpy/Numarray/Numeric python home page") package - I use numarray rather than numpy because the compatibilty with boost.python python/C++ wrapping is better . Rather than working with full words, I chose mathematical symbols and a simple density algorithm to construct the image, no need to align the symbols to the contours. Most of the symbols are from the Lucidia Sans Unicode, using the ugly but functional interface of [fontforge](http://fontforge.sourceforge.net/ "Font editing software") .

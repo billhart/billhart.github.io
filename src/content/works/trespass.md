@@ -15,13 +15,9 @@ slug: trespass
 legacy_nid: 69
 archive_video: files/videos/video/trespass.mp4
 vimeo_id: '118452224'
+featured_image: "/media/archive/img/trespass_large.jpg"
+media_poster: "/media/video-posters/trespass.webp"
 ---
-
-<script>
-  import VimeoEmbed from "#lib/components/VimeoEmbed.svelte";
-</script>
-
-<VimeoEmbed id="118452224" />
 
 *Trespass*, 1992, Another analogue video I made as a second year BFA student.   Shot in and around Remarkable Cave, Tasman Peninsula, Tasmania. A bunch of local boys having fun throwing video cameras off cliffs and also considering their identity at a time of emerging awareness of indigenous culture. Tasman peninsula is a special place; site of extraordinary beauty, massacres, brutal penal colonies and honeymooners swept from the rocks by freak waves.
 
