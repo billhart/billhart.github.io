@@ -6,6 +6,7 @@
   let { work, Content } = $props();
 
   const poster = $derived(work.media_poster || work.featured_image);
+  const footerTags = $derived([...work.archiveYearTags, ...work.tags]);
 </script>
 <svelte:head><title>{work.title} — Bill Hart</title><meta name="description" content={work.summary || work.title} /><link rel="canonical" href={`https://billh.art/${work.slug === 'front-page' ? '' : work.slug + '/'}`} /><meta property="og:title" content={work.title} />{#if work.featured_image}<meta property="og:image" content={`https://billh.art${work.featured_image}`} />{/if}</svelte:head>
 
@@ -51,7 +52,13 @@
       {#if work.archive_video && !work.video_file && !work.vimeo_id}<p class="archive-video-note">This archived video is not yet available online.</p>{/if}
       {#if work.video_file && work.vimeo_id}<p><a href={work.video_file} download={work.video_file.startsWith('/') ? '' : undefined}>{work.video_file.startsWith('/') ? 'Download' : 'Open'} archived video (H.265)</a></p>{/if}
     </div>
-    {#if work.tags.length}<nav class="work-tags" aria-label="Tags">{#each work.tags as tag (tag)}<a class="work-lozenge" href={`/tags/${tagSlug(tag)}/`}>{tag}</a>{/each}</nav>{/if}
+    {#if footerTags.length}
+      <nav class="work-tags" aria-label="Tags">
+        {#each footerTags as tag (tag)}
+          <a class="work-lozenge" href={`/tags/${tagSlug(tag)}/`}>{tag}</a>
+        {/each}
+      </nav>
+    {/if}
     {#if work.slug === 'front-page'}<p class="archive-entry"><a href="/works/">Browse the works & archive →</a><br /><a href="/explore/">Explore the tag navigator →</a></p>{/if}
   </div></div>
 </article>

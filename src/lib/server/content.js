@@ -1,5 +1,5 @@
 import matter from 'gray-matter';
-import { r2VideoUrl, archiveVideos } from '../archive-videos.js';
+import { archiveVideoSrc, archiveVideos } from '../archive-videos.js';
 import { isYearTag, topicTags } from '../tags.js';
 import workRedirects from './work-redirects.json';
 const files = import.meta.glob('/src/content/works/*.md', { query: '?raw', import: 'default', eager: true });
@@ -9,8 +9,8 @@ export const works = activeFiles.map(([path, raw]) => {
   const { data, content } = matter(raw);
   const slug = path.split('/').pop().replace(/\.md$/, '');
   if (!data.title || !Array.isArray(data.tags)) throw new Error(`Invalid work: ${path}`);
-  if (import.meta.env.BILLH_PAGES_BUILD && data.video_file && archiveVideos[slug] === data.video_file) {
-    data.video_file = r2VideoUrl(data.video_file);
+  if (data.video_file && archiveVideos[slug] === data.video_file) {
+    data.video_file = archiveVideoSrc(data.video_file);
   }
   const previewImage = data.featured_image ||
     content.match(/!\[[^\]\n]*\]\(<?(\/media\/[^<>\n)]+?\.(?:avif|gif|jpe?g|png|webp))>?(?: +"[^"\n]*")?\)/i)?.[1];
