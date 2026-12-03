@@ -5,6 +5,7 @@ updated: '2010-06-03'
 source: drupal
 legacy_nid: 35
 tags:
+- '2006'
 - papers
 summary: ''
 featured_image: /media/archive/img/resolution-graph.jpg

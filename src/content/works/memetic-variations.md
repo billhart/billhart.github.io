@@ -5,6 +5,7 @@ updated: '2010-07-20'
 source: drupal
 legacy_nid: 46
 tags:
+- '2006'
 - animation
 - generative
 - memetic variations

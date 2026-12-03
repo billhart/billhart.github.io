@@ -5,6 +5,7 @@ updated: '2010-07-20'
 source: drupal
 legacy_nid: 120
 tags:
+- '2008'
 - phd
 summary: 2001 Words - animation, precursor of this project. Text - previsualisation,
   precursor of this project. 2002 The Writing Machine - my first foray into OpenGL

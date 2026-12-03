@@ -5,6 +5,7 @@ updated: '2010-07-20'
 source: drupal
 legacy_nid: 51
 tags:
+- '2006'
 - methods
 - phd
 summary: Spring simulation as a method to attract an object (such as a peice of text)

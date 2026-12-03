@@ -5,6 +5,7 @@ updated: '2010-07-20'
 source: drupal
 legacy_nid: 53
 tags:
+- '2006'
 - methods
 - phd
 summary: 'I have been thinking about and looking for ways to document the output of

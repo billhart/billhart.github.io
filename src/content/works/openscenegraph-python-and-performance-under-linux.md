@@ -5,6 +5,7 @@ updated: '2010-07-20'
 source: drupal
 legacy_nid: 58
 tags:
+- '2006'
 - methods
 - opengl
 - openscenegraph

@@ -5,6 +5,7 @@ updated: '2010-06-03'
 source: drupal
 legacy_nid: 106
 tags:
+- '2006'
 - NPR
 - methods
 - phd

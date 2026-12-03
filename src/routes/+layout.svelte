@@ -4,6 +4,7 @@
   import { page } from '$app/state';
   let { children } = $props();
   let menuOpen = $state(false);
+  let topBarHeight = $state(0);
   afterNavigate(({ from, to }) => {
     if (from?.url.pathname !== to?.url.pathname) menuOpen = false;
   });
@@ -15,8 +16,8 @@
   <link href="https://fonts.googleapis.com/css?family=Amatic+SC:400,700|IBM+Plex+Sans:300,700&display=swap" rel="stylesheet" />
 </svelte:head>
 <a class="skip-link" href="#content">Skip to content</a>
-<div class="site-container">
-  <header class="top" id="top">
+<div class="site-container" id="top" style:--top-bar-height={topBarHeight ? `${topBarHeight}px` : undefined}>
+  <header class="top" bind:offsetHeight={topBarHeight}>
     <a class="logo" href="/" aria-current={page.url.pathname === '/' ? 'page' : undefined}>Bill Hart - Art and Technology</a>
     <button class="menu-toggle" aria-controls="navigation" aria-expanded={menuOpen} onclick={() => menuOpen = !menuOpen}>Menu</button>
     <nav id="navigation" class={['navbar', { open: menuOpen }]} aria-label="Main navigation">
@@ -37,6 +38,9 @@
       </ul>
     </nav>
   </header>
-  <main id="content" class="main">{@render children()}</main>
-  <footer class="footer"><div class="footer__copyright"><p>© Bill Hart · <a href="/works/">Archive</a> · <a href="/explore/">Explore connections</a> · <a href="https://vimeo.com/billhart">Vimeo</a></p></div><a class="back-top" href="#top">Back to top ↑</a></footer>
+  <main id="content" class="main" tabindex="-1">{@render children()}</main>
+  <footer class="footer">
+    <p class="footer__copyright">© Bill Hart</p>
+    <a class="back-top" href="#top">Back to top ↑</a>
+  </footer>
 </div>

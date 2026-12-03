@@ -77,6 +77,12 @@ Use Chromium for Sveltia's local folder workflow. Open `/admin/`, choose the loc
 
 Use **Sign In with GitHub** at the [live CMS](https://billh.art/admin/). Published edits commit to `master` in `billhart/billhart.github.io` and trigger the Pages deployment. The GitHub App is scoped to that repository with Contents read/write and Metadata read. Its callback uses the [Sveltia CMS Authenticator](https://github.com/sveltia/sveltia-cms-auth) Worker identified by `backend.base_url` in `static/admin/config.yml`. The Worker accepts `billh.art` and stores `GITHUB_CLIENT_SECRET` as a Cloudflare secret.
 
+Use **Featured image** (`featured_image` in Markdown) to choose the background artwork for a post. If omitted, the first local Markdown image in the body is used. Put body images on their own lines with a blank line between images, and provide descriptive alt text. Standalone images and linked image thumbnails stack with consistent spacing. Large images fill the text column, and smaller ones keep their original size.
+
+Keep a work’s stills, video documentation, and screen captures on its main article. When merging entries, add the retired slugs to `src/lib/server/work-redirects.json` so old links reach the main article. Keep existing `video-map.json` keys for archived clips embedded in the article.
+
+Keep the author’s original wording when consolidating pages. Trim repeated phrases and keep unique details and credits with the relevant media.
+
 Set `vimeo_id` to add a click-to-load Vimeo player with `dnt=1`. Existing imported `<VimeoEmbed />` components are retained. `video_file` accepts a root-relative media path or hosted HTTPS URL. `archive_video` preserves the original Drupal path; it is not a playable URL. Videos without an online copy are identified on their pages.
 
 ## Repeat the migration

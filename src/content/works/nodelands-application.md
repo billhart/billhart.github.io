@@ -5,6 +5,7 @@ updated: '2010-06-03'
 source: drupal
 legacy_nid: 30
 tags:
+- '2006'
 - flash
 - network visualisation
 - 'null'

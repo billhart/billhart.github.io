@@ -5,6 +5,7 @@ updated: '2010-07-20'
 source: drupal
 legacy_nid: 59
 tags:
+- '2006'
 - idea ecology
 - phd
 summary: Idea Ecology or Ecology of Terms or Taxonomic Ecology would possibly be either

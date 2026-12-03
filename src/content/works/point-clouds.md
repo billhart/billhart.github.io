@@ -12,10 +12,13 @@ tags:
 summary: ' As part of the Sargasso project I''ve been exploring capturing and generating
   point clouds.  The process is simple, take lots of photos in a space (seems to work
   best when there is an object of focus).  Feed the photo''s to some "structure f'
+featured_image: /media/archive/img/1/dino1Snap00.jpg
 slug: point-clouds
 ---
 
-![](/media/archive/img/1/dino1Snap02.jpg)![](/media/archive/img/1/dino1Snap00.jpg)
+![Close view of a point cloud showing a dinosaur figure on a pedestal](/media/archive/img/1/dino1Snap02.jpg)
+
+![Wide view of the point cloud with the dinosaur figure at the centre of the room](/media/archive/img/1/dino1Snap00.jpg)
 
 As part of the Sargasso project I've been exploring capturing and generating point clouds.  The process is simple, take lots of photos in a space (seems to work best when there is an object of focus).  Feed the photo's to some "structure from motion" software from Noah Snavely at the University of Washington called [bundler](http://phototour.cs.washington.edu/bundler/).
 

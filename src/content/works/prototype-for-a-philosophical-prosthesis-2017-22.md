@@ -4,6 +4,7 @@ date: '2022-01-24'
 updated: '2022-01-24'
 source: publii
 tags:
+- '2022'
 - art machines
 - art works
 - generative art

@@ -5,17 +5,18 @@
   import { tagSlug } from '#lib/tags.js';
   let { work, Content } = $props();
 
+  const heroImage = $derived(work.previewImage);
   const poster = $derived(work.media_poster || work.featured_image);
   const footerTags = $derived([...work.archiveYearTags, ...work.tags]);
 </script>
-<svelte:head><title>{work.title} — Bill Hart</title><meta name="description" content={work.summary || work.title} /><link rel="canonical" href={`https://billh.art/${work.slug === 'front-page' ? '' : work.slug + '/'}`} /><meta property="og:title" content={work.title} />{#if work.featured_image}<meta property="og:image" content={`https://billh.art${work.featured_image}`} />{/if}</svelte:head>
+<svelte:head><title>{work.title} — Bill Hart</title><meta name="description" content={work.summary || work.title} /><link rel="canonical" href={`https://billh.art/${work.slug === 'front-page' ? '' : work.slug + '/'}`} /><meta property="og:title" content={work.title} />{#if heroImage}<meta property="og:image" content={`https://billh.art${heroImage}`} />{/if}</svelte:head>
 
 <article class="post">
-  <div class="main__left"><div class={['hero', { 'hero--plain': !work.featured_image }]}>
-    {#if work.featured_image}
+  <div class="main__left"><div class={['hero', { 'hero--plain': !heroImage }]}>
+    {#if heroImage}
       <figure class="hero__image">
         <div class="hero-artwork">
-          <img class="hero__image-img" src={work.featured_image} alt={work.title} fetchpriority="high" />
+          <img class="hero__image-img" src={heroImage} alt={work.title} fetchpriority="high" />
         </div>
         {#if work.image_caption}<figcaption>{work.image_caption}</figcaption>{/if}
       </figure>

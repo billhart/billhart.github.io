@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { archiveVideos, r2VideoUrl } from '../src/lib/archive-videos.js';
+import workRedirects from '../src/lib/server/work-redirects.json' with { type: 'json' };
 
 const pages = process.argv.includes('--pages');
 const root = path.resolve(pages ? 'build-pages' : 'build');
@@ -36,10 +37,11 @@ assert.ok(fs.existsSync(path.join(root,'admin/config.yml')));
 
 if (pages) assert.ok(!fs.existsSync(path.join(root, 'media/video')), 'Pages artifact contains archive video files');
 for (const [slug, localPath] of Object.entries(archiveVideos)) {
-  const html = fs.readFileSync(path.join(root, slug, 'index.html'), 'utf8');
+  const pageSlug = workRedirects[slug] ?? slug;
+  const html = fs.readFileSync(path.join(root, pageSlug, 'index.html'), 'utf8');
   const expectedUrl = pages ? r2VideoUrl(localPath) : localPath;
-  assert.ok(html.includes(`href="${expectedUrl}"`), `Expected video link on /${slug}/: ${expectedUrl}`);
-  if (pages) assert.ok(!html.includes(`="${localPath}"`), `Local video URL in Pages build for /${slug}/`);
+  assert.ok(html.includes(`href="${expectedUrl}"`), `Expected video link on /${pageSlug}/: ${expectedUrl}`);
+  if (pages) assert.ok(!html.includes(`="${localPath}"`), `Local video URL in Pages build for /${pageSlug}/`);
   else assert.ok(fs.statSync(path.join(root, localPath)).size > 0, `Missing local preview file: ${localPath}`);
 }
 

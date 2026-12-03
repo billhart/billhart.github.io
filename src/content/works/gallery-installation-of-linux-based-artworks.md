@@ -5,6 +5,7 @@ updated: '2010-07-20'
 source: drupal
 legacy_nid: 133
 tags:
+- '2006'
 - art appliance
 - installation
 - methods

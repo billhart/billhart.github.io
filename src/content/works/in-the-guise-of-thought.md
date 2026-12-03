@@ -6,6 +6,7 @@ source: drupal
 legacy_nid: 198
 tags:
 - '2011'
+- documentation
 - exhibition
 - generative
 - guise
@@ -22,6 +23,7 @@ slug: in-the-guise-of-thought
 
 <script>
   import ArchiveVideo from '#lib/components/ArchiveVideo.svelte';
+  import VimeoEmbed from '#lib/components/VimeoEmbed.svelte';
   import { archiveVideos, archiveVideoSrc } from '#lib/archive-videos.js';
 
   const documentationVideo = name => archiveVideoSrc(archiveVideos[`in-the-guise-of-thought-${name}`]);
@@ -51,6 +53,12 @@ In making this work I was thinking about representing processes of self-awarenes
 
 <ArchiveVideo src={documentationVideo('front-screen-screen-capture')} title="Front screen capture" poster="/media/archive/video_thumbs/1002/video-thumb-for-1002-5_0.jpg" />
 
+The front and rear screen captures were generated offline, so their timing differs from the live installation. Lower resolution and video compression also obscure some detail.
+
+**Front panel on Vimeo**
+
+<VimeoEmbed id="28260430" title="In the Guise of Thought – Front Panel" poster="/media/video-posters/in-the-guise-of-thought-front-panel.webp" />
+
 In recent years empirical evidence has emerged that suggests that language has a different relationship to thought, that different languages have different structures and concepts, the language you think in, definitely shapes how and what you can think about. Recent research suggests that for most people up to 80% of our thought is in words, that the way we use language influences our physical interactions with the world, for instance; if when you are looking for something, you mentally repeat its name to yourself, there is a measurable improvement in your ability to “spot” the object. So when thinking about representing internal language I visualised a seething sea of language, of vague and amorphous concepts forming and rippling, struggling to form or perceive a larger meaning. Thinking and communicating with words is an active process. The text for this part of the work comes from quotes about language, cognition and interior experience, which I have edited and added alternative expressions.
 
 While making this work I read an extraordinary book written in the late 1970’s by maverick psychologist [Julian Jayne](http://www.julianjaynes.org)s. Entitled “The emergence of consciousness in the breakdown of the bicameral mind”, Jaynes argues that the human mind has evolved, and that what we now think of as consciousness, the presence of an internal ‘I’, has only occurred in the last few thousand years. It is a fascinating book, along the way he provides explanations for war, religion, superstition, science and schizophrenia. In particular he talks of auditory hallucination as being commonplace in Neolithic society as the mind was not yet well integrated. In thinking about this I thought about the great weight of literature and represented experience we accumulate, the often-contradictory voices of wisdom and authority that we all carry around with us. The “voices” come from copyright free recordings of William Burroughs, Sylvia Plath, Dylan Thomas, Joanna Lumley, Timothy Leary, Laurie Anderson plus some other lesser-known figures.
@@ -64,6 +72,10 @@ The final element of the work depicts figures, objects and spaces shifting and f
 **Rear screen capture**
 
 <ArchiveVideo src={documentationVideo('rear-screen-screen-capture')} title="Rear screen capture" poster="/media/archive/video_thumbs/1003/video-thumb-for-1003-4_0.jpg" />
+
+**Rear panel on Vimeo**
+
+<VimeoEmbed id="28259357" title="In the Guise of Thought – Rear Panel" poster="/media/video-posters/in-the-guise-of-thought-rear-panel.webp" />
 
 One of the motivators for my art practice is the opportunity technological development provides to explore new modes of representation, and this new possibility of turning collections of images into point clouds, suggested a different approach to animation, animating hundreds of thousands of individual points in space, rather than a few thousand more complex objects as my earlier work had done. In making this image based component of the work I was thinking about the descent into sleep, the journey from wakeful consciousness through the hypnagogic state of splurging colours and gentle hallucinations to the extinction of conscious self awareness in the deep sleep state. The imagery comes from objects and people in my immediate family, and like mental images they fade and shift when looked at too closely.
 

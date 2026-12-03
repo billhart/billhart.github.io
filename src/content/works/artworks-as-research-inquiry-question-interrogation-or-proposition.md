@@ -5,6 +5,7 @@ updated: '2010-06-03'
 source: drupal
 legacy_nid: 132
 tags:
+- '2006'
 - conceptual
 - ideas
 - phd

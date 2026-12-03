@@ -5,6 +5,7 @@ updated: '2010-07-20'
 source: drupal
 legacy_nid: 5
 tags:
+- '2006'
 - about
 summary: I am an artist and lecturer in E(lectronic) Media at the Tasmanian School
   of Art at the University of Tasmania .  I make prints, software art and immersive

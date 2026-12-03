@@ -22,8 +22,8 @@
     {#each filtered as work (work.slug)}
       <article class="work-card">
         <a class="work-image" href={'/' + work.slug + '/'} tabindex="-1" aria-hidden="true">
-          {#if work.featured_image}
-            <img src={work.featured_image} alt="" loading="lazy" />
+          {#if work.previewImage}
+            <img src={work.previewImage} alt="" loading="lazy" />
           {:else}
             <div class="type-image">
               <span>{work.vimeo_id ? '▷' : '↗'}</span>
