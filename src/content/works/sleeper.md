@@ -5,10 +5,13 @@ updated: '2010-07-20'
 source: drupal
 legacy_nid: 119
 tags:
+- '2000'
 - '2001'
 - generative
 - projects
 - video
+- installation
+- art works
 summary: ' Sleeper Reactive Installation: plasma screen, print, 2 channel audio and
   chair, 2000, Linden Gallery, Melbourne, part of the Bunker project produced by Experimenta'
 slug: sleeper

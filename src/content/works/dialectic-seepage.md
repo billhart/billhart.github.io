@@ -9,6 +9,7 @@ tags:
 - memetic variations
 - phd
 - submission
+- art works
 summary: 'Takes two quotes, one by Noam Chomsky from the 1970’s at the height of the
   acceptance of his theory of universal grammar: Language is a process of free creation,
   its laws and principles are fixed, but the manner in which the principles of g'

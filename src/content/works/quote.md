@@ -9,6 +9,8 @@ tags:
 - integrationism
 - memetic variations
 - phd
+- generative
+- art works
 summary: '"Quote" starts from two quotations about language. The first by Noam Chomsky
   is:'
 archive_video: files/videos/video/quote.mp4

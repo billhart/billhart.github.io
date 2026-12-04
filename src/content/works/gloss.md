@@ -8,6 +8,7 @@ tags:
 - '2009'
 - gloss
 - prints
+- exhibition
 summary: ' Gloss was an exhibition of prints and software art at a small commercial
   gallery in Hobart.  It drew heavily on the imagery and processes I have been working
   with in my PhD candidature, but with outcomes resolved as prints. From the catalo'

@@ -8,7 +8,8 @@ tags:
 - '2008'
 - memetic variations
 - phd
-- submisson
+- submission
+- art works
 summary: This work evolved from my earliest experiments with animation of text to
   form images. It is a meditation on the enlightenment belief in the power of pure
   logic to act upon the world, the transformation of the abstract thought of symbolic

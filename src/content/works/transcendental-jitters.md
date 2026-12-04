@@ -9,6 +9,7 @@ tags:
 - memetic variations
 - phd
 - submission
+- art works
 summary: Makes a connection between the detritus of the body, the stuff (skin, hair,
   bacteria) that we constantly shed and exchange with our environment, where we exist
   as a mobile collaborative colony of cells, and the abstracted world of sensation

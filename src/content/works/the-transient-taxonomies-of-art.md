@@ -9,6 +9,7 @@ tags:
 - idea ecology
 - phd
 - submission
+- artworks
 summary: The content for this work is based on a web site developed by Robert Belton,
   called Words of Art I had been experimenting with force directed graphs, when I
   saw this web site and thought of it as an ontology, a rhizome of cross referenced

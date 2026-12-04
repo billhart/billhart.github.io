@@ -8,6 +8,7 @@ tags:
 - '1999'
 - darf
 - prints
+- art works
 summary: Chatterbox 1999 (131 x 71 cm) was one of a series of images shown at the
   Cracow International Print trienniale. Each "pixel" in the image is a still from
   a video of the mouth talking.

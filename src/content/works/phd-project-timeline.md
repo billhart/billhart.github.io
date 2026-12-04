@@ -16,11 +16,11 @@ slug: phd-project-timeline
 **2001**
 
 - [Words](/words/) - animation, precursor of this project.
-- [Text](/text/) - previsualisation, precursor of this project.
+- [Text](/the-writing-machine/#text-previsualisation) - previsualisation, precursor of this project.
 
 **2002**
 
-- [The Writing Machine](/the-writing-machine-video-documentation/) - my first foray into OpenGL based real time imagery.
+- [The Writing Machine](/the-writing-machine/) - my first foray into OpenGL based real time imagery.
 
 **2003**
 

@@ -10,6 +10,7 @@ tags:
 - memetic variations
 - openscenegraph
 - phd
+- art works
 summary: 'An updated version introducing colour, paper background (Major Mat Mason
   - Moon Mission, 1968 flyleaf - a little too pink ?) and handwritten glyphs of roman
   and greek alphabet and assorted mathematical symbols. Still requires a little more '

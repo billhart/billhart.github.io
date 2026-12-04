@@ -7,6 +7,7 @@ legacy_nid: 35
 tags:
 - '2006'
 - papers
+- writing
 summary: ''
 featured_image: /media/archive/img/resolution-graph.jpg
 slug: electronic-display-resolution-changing-with-time

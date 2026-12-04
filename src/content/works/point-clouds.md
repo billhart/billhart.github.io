@@ -8,7 +8,7 @@ tags:
 - '2010'
 - projects
 - research
-- sargasso
+- point clouds
 summary: ' As part of the Sargasso project I''ve been exploring capturing and generating
   point clouds.  The process is simple, take lots of photos in a space (seems to work
   best when there is an object of focus).  Feed the photo''s to some "structure f'

@@ -6,8 +6,8 @@ source: drupal
 legacy_nid: 34
 tags:
 - '2006'
-- 'null'
 - papers
+- writing
 summary: ''
 featured_image: /media/archive/img/cost_v_time.jpg
 slug: cost-v-s-time-for-production-crt-televisions

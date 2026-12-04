@@ -8,6 +8,8 @@ tags:
 - '2008'
 - phd
 - submission
+- generative
+- art works
 summary: Ambient is an adjective relating to the immediate surroundings of something,
   and cognition is the mental process of acquiring knowledge and understanding, so
   the work is exploring the circumstances that surround thought and understanding.

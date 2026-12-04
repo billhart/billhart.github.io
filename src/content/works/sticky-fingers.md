@@ -8,6 +8,7 @@ tags:
 - '1997'
 - darf
 - prints
+- art works
 summary: Sticky Fingers 1997 (75 x 100 cm) was the Grand Prize Winner at the 4th Sapporo
   International Print Bienniale. In this image I refined a simple technique of "screening"
   in photoshop, where a full size grayscale "screen" image is developed t

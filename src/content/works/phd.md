@@ -8,7 +8,7 @@ tags:
 - '2011'
 - about
 - conceptual
-- generative art
+- generative
 - phd
 - speculative
 - writing

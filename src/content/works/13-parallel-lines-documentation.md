@@ -5,6 +5,9 @@ source: vimeo
 vimeo_id: '118306024'
 tags:
 - '2015'
+- plotbot
+- installation
+- art works
 summary: Close up of 13 parallel lines drawn with a modified Makelangelo drawing machine.
 slug: 13-parallel-lines-documentation
 featured_image: /media/video-posters/13-parallel-lines-closeup.webp

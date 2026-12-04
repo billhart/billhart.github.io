@@ -7,7 +7,7 @@ tags:
 - '2022'
 - art machines
 - art works
-- generative art
+- generative
 - making
 - tinkering
 summary: 'My personal experience that the task of simulating vision and speech can

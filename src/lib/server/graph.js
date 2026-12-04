@@ -17,6 +17,9 @@ for (const work of works) {
 
 export const tagRedirects = new Map([['null', '/explore/']]);
 const topics = new Set(graph.nodes.map(tag => tag.id));
+if (!topics.has('sargasso')) {
+  tagRedirects.set('sargasso', '/beneath-the-sargasso-sea-exhibition-cast-2011/');
+}
 for (const [alias, canonical] of tagAliases) {
   if (topics.has(canonical)) tagRedirects.set(alias, '/tags/' + canonical + '/');
 }

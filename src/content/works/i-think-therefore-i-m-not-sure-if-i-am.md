@@ -8,6 +8,7 @@ tags:
 - '2002'
 - darf
 - prints
+- art works
 summary: I think therefore I'm not sure if I am... 2002 (76 x 125 cm) is an image
   constructed from the text of Descartes' meditations. I've always been suspicious
   of the Barthesian notion that images can be reduced to texts. The same words can

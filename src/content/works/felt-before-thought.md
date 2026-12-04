@@ -8,6 +8,7 @@ tags:
 - '2002'
 - darf
 - prints
+- art works
 summary: Felt Before Thought 2002 (160 x 56 cm) is an image constructed from finger
   prints. This image was the result of a series of experiments using the opensource
   "Gimp" image editing tool as an engine, and the perl programming language to develo

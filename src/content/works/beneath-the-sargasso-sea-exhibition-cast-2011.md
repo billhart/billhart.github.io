@@ -8,8 +8,7 @@ tags:
 - '2009'
 - installation
 - projects
-- research
-- sargasso
+- proposal
 summary: Below is the proposal for a solo exhibition I will be developing for CAST
   (Contemporary Art Services Tasmania) for early 2011.  The Sargasso Sea is a metaphor
   for the mind, and that is my ambitious intention to create an immersive represent

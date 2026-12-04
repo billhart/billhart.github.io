@@ -8,6 +8,7 @@ tags:
 - '2009'
 - gloss
 - prints
+- art works
 summary: The Interlocutor 2OO9 Inkjet print on archival paper Edition of 5 112 x 72
   cm
 slug: the-interlocutor

@@ -9,6 +9,7 @@ tags:
 - flow
 - phd
 - submission
+- art works
 summary: 'Depicts an ongoing exchange of observations and distillations of knowledge
   about the world between father and son. The text comes from a collection of quotations
   about art and science compiled by Jason Newquist The two figures are rendered '

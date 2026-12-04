@@ -3,7 +3,8 @@ title: Artist Tinkerer Thinkerer
 date: '2020-05-21'
 updated: '2020-05-25'
 source: publii
-tags: []
+tags:
+- about
 summary: Tintype Photograph © Phillip England 2019 I am a creative practitioner who
   lives and works in Hobart, Tasmania, my work encompasses art, science, philosophy,
   explored through tinkering with technology. You can find examples of my work on
