@@ -10,6 +10,20 @@ export default defineConfig(() => {
   const output = pages ? 'build-pages' : 'build';
   const staticAdapter = adapter({ pages: output, strict: true });
   return {
+    server: {
+      watch: {
+        // Serve archive media from disk without watching every tile and generated copy.
+        usePolling: false,
+        ignored: [
+          '**/static/media/archive/**',
+          '**/build/**',
+          '**/build-pages/**',
+          '**/.svelte-kit/**',
+          '**/.svelte-kit-pages/**',
+          '**/.venv/**'
+        ]
+      }
+    },
     define: { 'import.meta.env.BILLH_PAGES_BUILD': JSON.stringify(pages) },
     plugins: [sveltekit({
       extensions: ['.svelte', '.md'],
